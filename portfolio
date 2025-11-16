@@ -1,0 +1,7 @@
+echo "# tej-git" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/tejashwinit001-art/tej-git.git
+git push -u origin main
